@@ -755,7 +755,7 @@
         clearInterval(session.timerInterval);
         session.qIdx = 0;
         session.imageZoom = 1;
-        session.secondsRemaining = mod.durationMinutes * 60;
+        session.secondsRemaining = (mod.durationMinutes || 35) * 60;
         session.timerHidden = false;
         session.fiveMinWarned = false;
 
